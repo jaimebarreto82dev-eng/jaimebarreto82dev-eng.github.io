@@ -50,7 +50,7 @@ section{padding:70px 0}
 .chip.basiku{background:#EEF0EE;color:var(--muted)}
 .projetu-destake{display:grid;grid-template-columns:300px 1fr;background:#fff;border:1px solid var(--liña);border-radius:22px;overflow:hidden;margin-bottom:22px}
 .projetu-destake .imajen{background:var(--verde2);display:flex;gap:10px;justify-content:center;align-items:center;padding:22px}
-.projetu-destake .imajen img{width:46%;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.projetu-destake .imajen img{width:48%}
 .projetu-destake .testu{padding:28px 30px}
 .tipu{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde2);font-weight:700}
 .projetu h3{font-size:22px;margin:6px 0 10px}
@@ -60,15 +60,15 @@ section{padding:70px 0}
 .ligasaun a{font-weight:600;margin-right:18px;text-decoration:none}
 .grelha{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .kartaun{background:#fff;border:1px solid var(--liña);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.kartaun .foto{aspect-ratio:2/1;background:#E8EFEA;overflow:hidden}.kartaun .foto img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.kartaun .foto{aspect-ratio:2/1;background:#E8F3EC;overflow:hidden;display:flex;align-items:center;justify-content:center}.kartaun .foto img{width:100%;height:100%;object-fit:contain}
 .kartaun .foto.ikon{display:flex;align-items:center;justify-content:center;font-size:54px;color:var(--verde2);background:linear-gradient(135deg,#E8F3EC,#D8F3DC)}
 .kartaun .testu{padding:22px 24px}
 .galeria-titulu{display:flex;align-items:center;justify-content:space-between;margin:6px 0 12px}.galeria-titulu h3{margin:0;font-size:16px;color:var(--verde)}
 .seta button{width:44px;height:44px;border-radius:50%;border:1px solid var(--liña);background:#fff;font-size:22px;cursor:pointer;color:var(--verde);margin-left:6px}
 .galeria{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-bottom:26px}
-.galeria figure{flex:none;width:190px;margin:0;scroll-snap-align:start;min-width:0}
-.galeria figure.luan{width:420px}
-.galeria img{border-radius:14px;border:1px solid var(--liña);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.galeria figure{flex:none;width:200px;margin:0;scroll-snap-align:start;min-width:0}
+.galeria figure.luan{width:460px;align-self:center}
+.galeria img{width:100%}
 .galeria figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
 @media(max-width:480px){.galeria figure.luan{width:300px}.galeria figure{width:160px}}
 .tuir-mai{border:1.5px dashed #C5CEC8;border-radius:22px;padding:18px;text-align:center;color:var(--muted);margin-top:22px;font-size:14.5px}
@@ -154,8 +154,8 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
 
   <article class="projetu projetu-destake">
     <div class="imajen">
-      <img src="assets/img/app-home.jpg" alt="Turista Cova-Lima: ekran inísiu" width="423" height="906" loading="lazy">
-      <img src="assets/img/app-mapa.jpg" alt="Turista Cova-Lima: mapa satélite" width="423" height="906" loading="lazy">
+      <img src="assets/img/app-home.webp" alt="Turista Cova-Lima: ekran inísiu" width="511" height="994" loading="lazy">
+      <img src="assets/img/app-mapa.webp" alt="Turista Cova-Lima: mapa satélite" width="511" height="994" loading="lazy">
     </div>
     <div class="testu">
       <div class="tipu" data-en="Featured · Android + Web">Destake · Android + Web</div>
@@ -179,18 +179,18 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
   <div class="galeria-titulu"><h3 data-en="Screenshots">Galeria ekran</h3>
     <div class="seta"><button type="button" id="gPrev" aria-label="Anterior">‹</button><button type="button" id="gNext" aria-label="Tuir mai">›</button></div></div>
   <div class="galeria" id="galeria" tabindex="0" aria-label="Galeria ekran Turista Cova-Lima">
-    <figure><img src="assets/img/app-login.jpg" alt="Login aplikasaun" width="423" height="906" loading="lazy"><figcaption>Login</figcaption></figure>
-    <figure><img src="assets/img/app-home-2.jpg" alt="Kategoria no merkadu ohin" width="423" height="906" loading="lazy"><figcaption data-en="Categories · Market today">Kategoria · Merkadu ohin</figcaption></figure>
-    <figure><img src="assets/img/app-lista.jpg" alt="Lista fatin turizmu" width="423" height="906" loading="lazy"><figcaption data-en="Places list">Lista fatin</figcaption></figure>
-    <figure><img src="assets/img/app-mapa.jpg" alt="Mapa satélite" width="423" height="906" loading="lazy"><figcaption data-en="Satellite map">Mapa satélite</figcaption></figure>
-    <figure><img src="assets/img/app-perfil.jpg" alt="Perfil utilizadór" width="423" height="906" loading="lazy"><figcaption>Perfil</figcaption></figure>
-    <figure class="luan"><img src="assets/img/admin-login.jpg" alt="Login web admin" width="1200" height="661" loading="lazy"><figcaption>Web admin · Login</figcaption></figure>
-    <figure class="luan"><img src="assets/img/admin-dashboard.jpg" alt="Dashboard web admin" width="1200" height="666" loading="lazy"><figcaption>Web admin · Dashboard</figcaption></figure>
+    <figure><img src="assets/img/app-login.webp" alt="Login aplikasaun" width="511" height="994" loading="lazy"><figcaption>Login</figcaption></figure>
+    <figure><img src="assets/img/app-home-2.webp" alt="Kategoria no merkadu ohin" width="511" height="994" loading="lazy"><figcaption data-en="Categories · Market today">Kategoria · Merkadu ohin</figcaption></figure>
+    <figure><img src="assets/img/app-lista.webp" alt="Lista fatin turizmu" width="511" height="994" loading="lazy"><figcaption data-en="Places list">Lista fatin</figcaption></figure>
+    <figure><img src="assets/img/app-mapa.webp" alt="Mapa satélite" width="511" height="994" loading="lazy"><figcaption data-en="Satellite map">Mapa satélite</figcaption></figure>
+    <figure><img src="assets/img/app-perfil.webp" alt="Perfil utilizadór" width="511" height="994" loading="lazy"><figcaption>Perfil</figcaption></figure>
+    <figure class="luan"><img src="assets/img/admin-login.webp" alt="Login web admin" width="1252" height="747" loading="lazy"><figcaption>Web admin · Login</figcaption></figure>
+    <figure class="luan"><img src="assets/img/admin-dashboard.webp" alt="Dashboard web admin" width="1252" height="752" loading="lazy"><figcaption>Web admin · Dashboard</figcaption></figure>
   </div>
 
   <div class="grelha">
     <article class="projetu kartaun">
-      <div class="foto"><img src="assets/img/admin-dashboard.jpg" alt="Dashboard web admin ho mapa 3D" width="1200" height="666" loading="lazy"></div>
+      <div class="foto"><img src="assets/img/admin-dashboard.webp" alt="Dashboard web admin ho mapa 3D" width="1252" height="752" loading="lazy"></div>
       <div class="testu">
         <div class="tipu">Web · Laravel</div>
         <h3 data-en="Tourism Admin System">Sistema Admin Turizmu</h3>
@@ -199,7 +199,7 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
       </div>
     </article>
     <article class="projetu kartaun">
-      <div class="foto ikon" aria-hidden="true">☁</div>
+      <div class="foto"><img src="assets/img/servidor.webp" alt="Diagrama: app Android no web admin liga ba servidór cloud AWS ho MySQL, backup no firewall" width="1200" height="600" loading="lazy"></div>
       <div class="testu">
         <div class="tipu" data-en="Server · AWS">Servidór · AWS</div>
         <h3 data-en="Deployment &amp; Security">Deploy no Seguransa</h3>
@@ -214,7 +214,7 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
 <section id="edukasaun" style="padding-top:20px"><div class="wrap">
   <div class="titulu"><span class="nu">04</span><h2 data-en="Education">Edukasaun</h2></div>
   <div class="edukasaun">
-    <div class="ikon" aria-hidden="true">🎓</div>
+    <div class="ikon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1B4332" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
     <div>
       <h3>Institute of Business (IOB)</h3>
       <p data-en="Bachelor's degree · Graduation December 2026 · Final project: Turista Cova-Lima">Lisensiatura · Graduasaun Dezembru 2026 · Projetu final: Turista Cova-Lima</p>
