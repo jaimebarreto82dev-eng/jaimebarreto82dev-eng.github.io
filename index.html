@@ -14,7 +14,7 @@
 :root{--verde:#1B4332;--verde2:#2D6A4F;--klaru:#D8F3DC;--osan:#E9C46A;--fundu:#FAFAF7;--tinta:#1F2A24;--muted:#5B6B62;--liña:#E3E8E4;--raio:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);background:var(--fundu);line-height:1.65}
-a{color:var(--verde2)}img{max-width:100%;display:block}
+a{color:var(--verde2)}img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 header.nav{position:sticky;top:0;z-index:10;background:rgba(250,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--liña)}
 .nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
@@ -60,7 +60,7 @@ section{padding:70px 0}
 .ligasaun a{font-weight:600;margin-right:18px;text-decoration:none}
 .grelha{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .kartaun{background:#fff;border:1px solid var(--liña);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
-.kartaun .foto{aspect-ratio:2/1;background:#E8F3EC;overflow:hidden;display:flex;align-items:center;justify-content:center}.kartaun .foto img{width:100%;height:100%;object-fit:contain}
+.kartaun .foto{aspect-ratio:16/10;background:#E8F3EC;overflow:hidden;display:flex;align-items:center;justify-content:center}.kartaun .foto img{width:100%;height:100%;object-fit:contain}
 .kartaun .foto.ikon{display:flex;align-items:center;justify-content:center;font-size:54px;color:var(--verde2);background:linear-gradient(135deg,#E8F3EC,#D8F3DC)}
 .kartaun .testu{padding:22px 24px}
 .galeria-titulu{display:flex;align-items:center;justify-content:space-between;margin:6px 0 12px}.galeria-titulu h3{margin:0;font-size:16px;color:var(--verde)}
