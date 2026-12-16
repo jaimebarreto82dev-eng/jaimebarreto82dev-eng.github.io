@@ -176,17 +176,6 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
   </article>
 
 
-  <div class="galeria-titulu"><h3 data-en="Screenshots">Galeria ekran</h3>
-    <div class="seta"><button type="button" id="gPrev" aria-label="Anterior">‹</button><button type="button" id="gNext" aria-label="Tuir mai">›</button></div></div>
-  <div class="galeria" id="galeria" tabindex="0" aria-label="Galeria ekran Turista Cova-Lima">
-    <figure><img src="assets/img/app-login.webp" alt="Login aplikasaun" width="511" height="994" loading="lazy"><figcaption>Login</figcaption></figure>
-    <figure><img src="assets/img/app-home-2.webp" alt="Kategoria no merkadu ohin" width="511" height="994" loading="lazy"><figcaption data-en="Categories · Market today">Kategoria · Merkadu ohin</figcaption></figure>
-    <figure><img src="assets/img/app-lista.webp" alt="Lista fatin turizmu" width="511" height="994" loading="lazy"><figcaption data-en="Places list">Lista fatin</figcaption></figure>
-    <figure><img src="assets/img/app-mapa.webp" alt="Mapa satélite" width="511" height="994" loading="lazy"><figcaption data-en="Satellite map">Mapa satélite</figcaption></figure>
-    <figure><img src="assets/img/app-perfil.webp" alt="Perfil utilizadór" width="511" height="994" loading="lazy"><figcaption>Perfil</figcaption></figure>
-    <figure class="luan"><img src="assets/img/admin-login.webp" alt="Login web admin" width="1252" height="747" loading="lazy"><figcaption>Web admin · Login</figcaption></figure>
-    <figure class="luan"><img src="assets/img/admin-dashboard.webp" alt="Dashboard web admin" width="1252" height="752" loading="lazy"><figcaption>Web admin · Dashboard</figcaption></figure>
-  </div>
 
   <div class="grelha">
     <article class="projetu kartaun">
@@ -246,11 +235,6 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
     try{localStorage.setItem('lian',l);}catch(_){}
   }
   [].forEach.call(document.querySelectorAll('.lian button'),function(b){b.addEventListener('click',function(){troka(b.dataset.lian);});});
-  var g=document.getElementById('galeria');
-  function muda(d){g.scrollBy({left:d*(g.clientWidth*0.8),behavior:'smooth'});}
-  document.getElementById('gPrev').addEventListener('click',function(){muda(-1);});
-  document.getElementById('gNext').addEventListener('click',function(){muda(1);});
-  g.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')muda(-1);if(e.key==='ArrowRight')muda(1);});
   var l=null;try{l=localStorage.getItem('lian');}catch(_){}
   if(!l&&navigator.language&&navigator.language.slice(0,2)==='en')l='en';
   if(l==='en')troka('en');
