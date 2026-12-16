@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaime Barreto · Dezenvolvedór Web no Móvel</title>
+<meta name="claude:search" content="Personal developer portfolio page with a green hero, profile photo, skills chips, featured project cards and contact links. A one-page CV-style website switchable between Tetum and English.">
+<meta name="description" content="Portfóliu Jaime Barreto: dezenvolvedór web no móvel husi Timor-Leste. Aplikasaun Android, sistema web Laravel no servidór.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Jaime Barreto · Dezenvolvedór Web no Móvel">
+<meta property="og:description" content="Aplikasaun Android, sistema web no servidór ba problema reál iha Timor-Leste.">
+<meta property="og:image" content="assets/img/jaime-portret.jpg">
+<style>
+:root{--verde:#1B4332;--verde2:#2D6A4F;--klaru:#D8F3DC;--osan:#E9C46A;--fundu:#FAFAF7;--tinta:#1F2A24;--muted:#5B6B62;--liña:#E3E8E4;--raio:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:var(--tinta);background:var(--fundu);line-height:1.65}
+a{color:var(--verde2)}img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:10;background:rgba(250,250,247,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--liña)}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
+.marka{font-weight:700;color:var(--verde);text-decoration:none;font-size:17px;margin-right:auto}
+.menu{display:flex;gap:18px}.menu a{color:var(--tinta);text-decoration:none;font-size:14.5px}.menu a:hover{color:var(--verde2)}
+.lian{display:flex;border:1px solid var(--liña);border-radius:20px;overflow:hidden}
+.lian button{border:0;background:none;padding:5px 11px;font-size:12.5px;cursor:pointer;color:var(--muted)}
+.lian button.ativu{background:var(--verde);color:#fff}
+.hero{background:var(--verde);color:#fff;padding:72px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.etiketa{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#B7E4C7}
+.hero h1{font-size:clamp(36px,6vw,58px);line-height:1.05;margin:12px 0 10px}
+.hero .papel{font-size:clamp(18px,2.4vw,23px);color:var(--osan);margin:0 0 16px}
+.hero p.intro{color:#D8F3DC;max-width:540px;margin:0 0 26px}
+.butaun{display:inline-block;padding:11px 20px;border-radius:24px;text-decoration:none;font-weight:600;font-size:14.5px;margin:0 8px 8px 0}
+.b1{background:#fff;color:var(--verde)}.b2{border:1.5px solid #fff;color:#fff}
+.retratu{justify-self:center;width:min(320px,80%);aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:4px solid rgba(255,255,255,.18)}
+.retratu img{width:100%;height:100%;object-fit:cover}
+.kuadru{display:flex;gap:28px;margin-top:30px;flex-wrap:wrap}
+.kuadru div strong{display:block;font-size:22px;color:#fff}.kuadru div span{font-size:13px;color:#B7E4C7}
+section{padding:70px 0}
+.titulu{display:flex;align-items:baseline;gap:12px;margin:0 0 26px}
+.titulu .nu{color:var(--verde2);font-weight:700;font-size:14px}
+.titulu h2{margin:0;font-size:clamp(24px,3.4vw,32px);color:var(--verde)}
+.konaba{display:grid;grid-template-columns:1.3fr 1fr;gap:36px}
+.konaba p{margin:0 0 14px;color:#33413A}
+.fatus{background:#fff;border:1px solid var(--liña);border-radius:var(--raio);padding:20px 22px}
+.fatus dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:14.5px}
+.fatus dt{color:var(--muted)}.fatus dd{margin:0;font-weight:600}
+.grupu{margin-bottom:18px}.grupu h3{font-size:14px;color:var(--muted);margin:0 0 10px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--klaru);color:var(--verde);padding:6px 13px;border-radius:20px;font-size:14px;font-weight:600}
+.chip.basiku{background:#EEF0EE;color:var(--muted)}
+.projetu-destake{display:grid;grid-template-columns:300px 1fr;background:#fff;border:1px solid var(--liña);border-radius:22px;overflow:hidden;margin-bottom:22px}
+.projetu-destake .imajen{background:var(--verde2);display:flex;gap:10px;justify-content:center;align-items:center;padding:22px}
+.projetu-destake .imajen img{width:46%;border-radius:14px;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.projetu-destake .testu{padding:28px 30px}
+.tipu{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--verde2);font-weight:700}
+.projetu h3{font-size:22px;margin:6px 0 10px}
+.projetu p{color:#3A4A42;margin:0 0 12px}
+.projetu ul{margin:0 0 14px;padding-left:20px;color:#3A4A42}
+.teknolojia{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.ligasaun a{font-weight:600;margin-right:18px;text-decoration:none}
+.grelha{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.kartaun{background:#fff;border:1px solid var(--liña);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.kartaun .foto{aspect-ratio:2/1;background:#E8EFEA;overflow:hidden}.kartaun .foto img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.kartaun .foto.ikon{display:flex;align-items:center;justify-content:center;font-size:54px;color:var(--verde2);background:linear-gradient(135deg,#E8F3EC,#D8F3DC)}
+.kartaun .testu{padding:22px 24px}
+.galeria-titulu{display:flex;align-items:center;justify-content:space-between;margin:6px 0 12px}.galeria-titulu h3{margin:0;font-size:16px;color:var(--verde)}
+.seta button{width:44px;height:44px;border-radius:50%;border:1px solid var(--liña);background:#fff;font-size:22px;cursor:pointer;color:var(--verde);margin-left:6px}
+.galeria{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-bottom:26px}
+.galeria figure{flex:none;width:190px;margin:0;scroll-snap-align:start;min-width:0}
+.galeria figure.luan{width:420px}
+.galeria img{border-radius:14px;border:1px solid var(--liña);box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.galeria figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+@media(max-width:480px){.galeria figure.luan{width:300px}.galeria figure{width:160px}}
+.tuir-mai{border:1.5px dashed #C5CEC8;border-radius:22px;padding:18px;text-align:center;color:var(--muted);margin-top:22px;font-size:14.5px}
+.edukasaun{background:#fff;border:1px solid var(--liña);border-radius:var(--raio);padding:22px 24px;display:flex;gap:18px;align-items:flex-start}
+.edukasaun .ikon{width:46px;height:46px;border-radius:12px;background:var(--klaru);display:flex;align-items:center;justify-content:center;font-size:22px;flex:none}
+.edukasaun h3{margin:0 0 4px;font-size:18px}.edukasaun p{margin:0;color:var(--muted)}
+#kontaktu{background:var(--verde);color:#fff}
+#kontaktu .titulu h2{color:#fff}#kontaktu .titulu .nu{color:var(--osan)}
+#kontaktu p.intro{color:#D8F3DC;max-width:560px;margin:0 0 26px}
+.kanal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kanal a{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px 18px;color:#fff;text-decoration:none}
+.kanal a:hover{background:rgba(255,255,255,.14)}
+.kanal span{display:block;font-size:12.5px;color:#B7E4C7;margin-bottom:4px}.kanal strong{font-size:14.5px;word-break:break-all}
+footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-align:center}
+@media(max-width:820px){.menu{display:none}.hero .wrap,.konaba,.projetu-destake,.grelha{grid-template-columns:1fr}.retratu{order:-1;width:200px}.kanal{grid-template-columns:1fr 1fr}.projetu-destake .imajen{padding:18px}}
+@media(max-width:480px){.kanal{grid-template-columns:1fr}section{padding:54px 0}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="marka" href="#">Jaime Barreto</a>
+  <nav class="menu">
+    <a href="#konaba" data-en="About">Konaba</a>
+    <a href="#abilidade" data-en="Skills">Abilidade</a>
+    <a href="#projetu" data-en="Projects">Projetu</a>
+    <a href="#edukasaun" data-en="Education">Edukasaun</a>
+    <a href="#kontaktu" data-en="Contact">Kontaktu</a>
+  </nav>
+  <div class="lian" role="group" aria-label="Lian / Language">
+    <button type="button" data-lian="tet" class="ativu">TET</button>
+    <button type="button" data-lian="en">EN</button>
+  </div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div>
+    <div class="etiketa" data-en="Portfolio · Timor-Leste">Portfóliu · Timor-Leste</div>
+    <h1>Jaime Barreto</h1>
+    <p class="papel" data-en="Web &amp; mobile developer">Dezenvolvedór web no móvel</p>
+    <p class="intro" data-en="I build Android apps, web systems and servers that solve real problems in Timor-Leste, from design and code to publishing on a live server.">Ha'u halo aplikasaun Android, sistema web no servidór ne'ebé rezolve problema reál iha Timor-Leste: husi dezeñu no kódigu, to'o publika iha servidór.</p>
+    <a class="butaun b1" href="#projetu" data-en="See projects">Haree projetu</a>
+    <a class="butaun b2" href="#kontaktu" data-en="Contact me">Kontaktu ha'u</a>
+    <div class="kuadru">
+      <div><strong>Android</strong><span>Flutter · Dart</span></div>
+      <div><strong>Web</strong><span>Laravel · MySQL</span></div>
+      <div><strong data-en="Server">Servidór</strong><span>Linux · AWS</span></div>
+    </div>
+  </div>
+  <div class="retratu"><img src="assets/img/jaime-portret.jpg" alt="Jaime Barreto" width="420" height="524"></div>
+</div></section>
+
+<section id="konaba"><div class="wrap">
+  <div class="titulu"><span class="nu">01</span><h2 data-en="About me">Konaba ha'u</h2></div>
+  <div class="konaba">
+    <div>
+      <p data-en="I am completing my degree at the Institute of Business (IOB) in Timor-Leste (graduation December 2026). I enjoy building systems that institutions and communities actually use, and I like owning the whole process: understanding the need, designing the screens, writing the code and putting it online.">Ha'u remata ona estudu iha Institute of Business (IOB), Timor-Leste (graduasaun Dezembru 2026). Ha'u gosta halo sistema ne'ebé instituisaun no komunidade uza duni, no ha'u gosta servisu iha prosesu tomak: komprende nesesidade, dezeña ekran, hakerek kódigu no publika online.</p>
+      <p data-en="My main project, Turista Cova-Lima, combines an Android app, a Laravel web admin with an approval workflow, and a cloud server — built for the municipal tourism office in Cova-Lima.">Ha'u nia projetu prinsipál, Turista Cova-Lima, kombina aplikasaun Android, web admin Laravel ho fluxu aprovasaun, no servidór cloud. Ha'u dezenvolve projetu ne'e ba servisu turizmu munisípiu Cova-Lima.</p>
+      <p data-en="I am looking for opportunities in software development, IT support or systems administration.">Ha'u buka oportunidade iha dezenvolvimentu software, suporte TI ka administrasaun sistema.</p>
+    </div>
+    <div class="fatus"><dl>
+      <dt data-en="Location">Lokalizasaun</dt><dd>Cova-Lima, Timor-Leste</dd>
+      <dt data-en="Education">Edukasaun</dt><dd>Institute of Business (IOB)</dd>
+      <dt data-en="Focus">Foku</dt><dd data-en="Mobile, web, server">Móvel, web, servidór</dd>
+    </dl></div>
+  </div>
+</div></section>
+
+<section id="abilidade" style="padding-top:0"><div class="wrap">
+  <div class="titulu"><span class="nu">02</span><h2 data-en="Skills">Abilidade</h2></div>
+  <div class="grupu"><h3 data-en="Mobile">Móvel</h3><div class="chips">
+    <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip" data-en="Firebase notifications (FCM)">Firebase notifikasaun (FCM)</span><span class="chip" data-en="GPS &amp; maps (OpenStreetMap)">GPS no mapa (OpenStreetMap)</span><span class="chip" data-en="Offline data (SQLite)">Dadus offline (SQLite)</span>
+  </div></div>
+  <div class="grupu"><h3>Web</h3><div class="chips">
+    <span class="chip">Laravel</span><span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">REST API</span><span class="chip">HTML · CSS · JavaScript</span><span class="chip">Leaflet · MapLibre</span>
+  </div></div>
+  <div class="grupu"><h3 data-en="Server &amp; tools">Servidór no ferramenta</h3><div class="chips">
+    <span class="chip">Linux (Ubuntu)</span><span class="chip">AWS Lightsail</span><span class="chip">Git · GitHub</span><span class="chip">Bash</span><span class="chip basiku" data-en="Python (basic)">Python (básiku)</span>
+  </div></div>
+</div></section>
+
+<section id="projetu" style="padding-top:20px"><div class="wrap">
+  <div class="titulu"><span class="nu">03</span><h2 data-en="Projects">Projetu</h2></div>
+
+  <article class="projetu projetu-destake">
+    <div class="imajen">
+      <img src="assets/img/app-home.jpg" alt="Turista Cova-Lima: ekran inísiu" width="423" height="906" loading="lazy">
+      <img src="assets/img/app-mapa.jpg" alt="Turista Cova-Lima: mapa satélite" width="423" height="906" loading="lazy">
+    </div>
+    <div class="testu">
+      <div class="tipu" data-en="Featured · Android + Web">Destake · Android + Web</div>
+      <h3>Turista Cova-Lima</h3>
+      <p data-en="A tourism information system for the Municipality of Cova-Lima: an Android app for visitors and a web admin for the tourism office.">Sistema informasaun turizmu ba Munisípiu Cova-Lima: aplikasaun Android ba vizitante no web admin ba servisu turizmu.</p>
+      <ul>
+        <li data-en="Map with routes for car/motorbike and the final walking path">Mapa ho rota ba kareta/motor no dalan la'o-ain ikus</li>
+        <li data-en="“Markets today”: shows which local markets are open by day and time">"Merkadu ohin": hatudu merkadu lokál ne'ebé loke tuir loron no oras</li>
+        <li data-en="Favourites, visit history and offline data">Favoritu, istória vizita no dadus offline</li>
+        <li data-en="Push notifications with Firebase and four languages">Notifikasaun ho Firebase no lian haat</li>
+      </ul>
+      <div class="teknolojia">Flutter · Dart · Firebase · Laravel · MySQL · OpenStreetMap</div>
+      <div class="ligasaun">
+        <a href="https://jaimebarreto82dev-eng.github.io/turista-covalima/" data-en="Project page →">Pájina projetu →</a>
+        <a href="https://github.com/jaimebarreto82dev-eng/turista-covalima/releases/latest" data-en="Download APK →">Download APK →</a>
+      </div>
+    </div>
+  </article>
+
+
+  <div class="galeria-titulu"><h3 data-en="Screenshots">Galeria ekran</h3>
+    <div class="seta"><button type="button" id="gPrev" aria-label="Anterior">‹</button><button type="button" id="gNext" aria-label="Tuir mai">›</button></div></div>
+  <div class="galeria" id="galeria" tabindex="0" aria-label="Galeria ekran Turista Cova-Lima">
+    <figure><img src="assets/img/app-login.jpg" alt="Login aplikasaun" width="423" height="906" loading="lazy"><figcaption>Login</figcaption></figure>
+    <figure><img src="assets/img/app-home-2.jpg" alt="Kategoria no merkadu ohin" width="423" height="906" loading="lazy"><figcaption data-en="Categories · Market today">Kategoria · Merkadu ohin</figcaption></figure>
+    <figure><img src="assets/img/app-lista.jpg" alt="Lista fatin turizmu" width="423" height="906" loading="lazy"><figcaption data-en="Places list">Lista fatin</figcaption></figure>
+    <figure><img src="assets/img/app-mapa.jpg" alt="Mapa satélite" width="423" height="906" loading="lazy"><figcaption data-en="Satellite map">Mapa satélite</figcaption></figure>
+    <figure><img src="assets/img/app-perfil.jpg" alt="Perfil utilizadór" width="423" height="906" loading="lazy"><figcaption>Perfil</figcaption></figure>
+    <figure class="luan"><img src="assets/img/admin-login.jpg" alt="Login web admin" width="1200" height="661" loading="lazy"><figcaption>Web admin · Login</figcaption></figure>
+    <figure class="luan"><img src="assets/img/admin-dashboard.jpg" alt="Dashboard web admin" width="1200" height="666" loading="lazy"><figcaption>Web admin · Dashboard</figcaption></figure>
+  </div>
+
+  <div class="grelha">
+    <article class="projetu kartaun">
+      <div class="foto"><img src="assets/img/admin-dashboard.jpg" alt="Dashboard web admin ho mapa 3D" width="1200" height="666" loading="lazy"></div>
+      <div class="testu">
+        <div class="tipu">Web · Laravel</div>
+        <h3 data-en="Tourism Admin System">Sistema Admin Turizmu</h3>
+        <p data-en="Web system where staff enter places, markets and accommodation, and the director approves them before they appear in the app. Dashboard with charts and a satellite / 2D / 3D map.">Sistema web ne'ebé funsionáriu hatama fatin, merkadu no akomodasaun, no diretora aprova molok mosu iha app. Dashboard ho gráfiku no mapa satélite / 2D / 3D.</p>
+        <div class="teknolojia">Laravel · PHP · MySQL · Leaflet · MapLibre</div>
+      </div>
+    </article>
+    <article class="projetu kartaun">
+      <div class="foto ikon" aria-hidden="true">☁</div>
+      <div class="testu">
+        <div class="tipu" data-en="Server · AWS">Servidór · AWS</div>
+        <h3 data-en="Deployment &amp; Security">Deploy no Seguransa</h3>
+        <p data-en="Set up and maintain the cloud server for the system: deploy script with automatic backup and status checks, firewall, secure SSH and regular system updates.">Prepara no mantein servidór cloud ba sistema: script deploy ho backup automátiku no cek status, firewall, SSH seguru no atualizasaun sistema regulár.</p>
+        <div class="teknolojia">AWS Lightsail · Ubuntu · Bash · Git</div>
+      </div>
+    </article>
+  </div>
+  <div class="tuir-mai" data-en="More projects coming soon.">Projetu foun sei mosu iha ne'e.</div>
+</div></section>
+
+<section id="edukasaun" style="padding-top:20px"><div class="wrap">
+  <div class="titulu"><span class="nu">04</span><h2 data-en="Education">Edukasaun</h2></div>
+  <div class="edukasaun">
+    <div class="ikon" aria-hidden="true">🎓</div>
+    <div>
+      <h3>Institute of Business (IOB)</h3>
+      <p data-en="Bachelor's degree · Graduation December 2026 · Final project: Turista Cova-Lima">Lisensiatura · Graduasaun Dezembru 2026 · Projetu final: Turista Cova-Lima</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="kontaktu"><div class="wrap">
+  <div class="titulu"><span class="nu">05</span><h2 data-en="Contact">Kontaktu</h2></div>
+  <p class="intro" data-en="Interested in working together or want to know more about a project? Get in touch.">Hakarak servisu hamutuk ka hatene liu tan kona-ba projetu ruma? Kontaktu ha'u.</p>
+  <div class="kanal">
+    <a href="mailto:jaimebarreto82.dev@gmail.com"><span>Email</span><strong>jaimebarreto82.dev@gmail.com</strong></a>
+    <a href="https://wa.me/67076492946" target="_blank" rel="noopener"><span>WhatsApp</span><strong>+670 7649 2946</strong></a>
+    <a href="https://www.linkedin.com/in/jaime-barreto-b7abb8407/" target="_blank" rel="noopener"><span>LinkedIn</span><strong>jaime-barreto</strong></a>
+    <a href="https://github.com/jaimebarreto82dev-eng" target="_blank" rel="noopener"><span>GitHub</span><strong>jaimebarreto82dev-eng</strong></a>
+  </div>
+</div></section>
+
+<footer>© 2026 Jaime Barreto · Timor-Leste</footer>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('[data-en]'));
+  els.forEach(function(e){e.setAttribute('data-tet',e.innerHTML);});
+  function troka(l){
+    els.forEach(function(e){e.innerHTML=e.getAttribute(l==='en'?'data-en':'data-tet');});
+    document.documentElement.lang=l==='en'?'en':'tet';
+    [].forEach.call(document.querySelectorAll('.lian button'),function(b){b.classList.toggle('ativu',b.dataset.lian===l);});
+    try{localStorage.setItem('lian',l);}catch(_){}
+  }
+  [].forEach.call(document.querySelectorAll('.lian button'),function(b){b.addEventListener('click',function(){troka(b.dataset.lian);});});
+  var g=document.getElementById('galeria');
+  function muda(d){g.scrollBy({left:d*(g.clientWidth*0.8),behavior:'smooth'});}
+  document.getElementById('gPrev').addEventListener('click',function(){muda(-1);});
+  document.getElementById('gNext').addEventListener('click',function(){muda(1);});
+  g.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')muda(-1);if(e.key==='ArrowRight')muda(1);});
+  var l=null;try{l=localStorage.getItem('lian');}catch(_){}
+  if(!l&&navigator.language&&navigator.language.slice(0,2)==='en')l='en';
+  if(l==='en')troka('en');
+})();
+</script>
+</body>
+</html>
