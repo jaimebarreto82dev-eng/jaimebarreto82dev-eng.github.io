@@ -242,7 +242,6 @@ footer{background:#14321F;color:#9DB8A6;font-size:13.5px;padding:22px 0;text-ali
   }
   [].forEach.call(document.querySelectorAll('.lian button'),function(b){b.addEventListener('click',function(){troka(b.dataset.lian);});});
   var l=null;try{l=localStorage.getItem('lian');}catch(_){}
-  if(!l&&navigator.language&&navigator.language.slice(0,2)==='en')l='en';
   if(l==='en')troka('en');
 })();
 </script>
